@@ -1,0 +1,9 @@
+openai
+tiktoken
+pydantic
+numpy
+python-dotenv
+httpx
+tenacity
+openai
+together
