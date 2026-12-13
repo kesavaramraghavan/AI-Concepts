@@ -8,14 +8,8 @@ Tool calling is a broader idea. A tool can be a function, search service, databa
 
 ## Architecture
 
-flowchart TD
-    A[User question] --> B[LLM]
-    B --> C{Tool required?}
-    C -->|No| D[Final answer]
-    C -->|Yes| E[Tool name and arguments]
-    E --> F[Validate and execute function]
-    F --> G[Return tool result to LLM]
-    G --> D
+<img width="696" height="1484" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/c2d57c09-f6ec-44f1-9135-faa809d9a96f" />
+
 
 ## A simple human analogy
 
