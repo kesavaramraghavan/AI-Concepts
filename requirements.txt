@@ -7,3 +7,4 @@ httpx
 tenacity
 openai
 together
+asyncio
