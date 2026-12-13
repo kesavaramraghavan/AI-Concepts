@@ -1,0 +1,3 @@
+{"custom_id": "review-0", "method": "POST", "url": "/v1/chat/completions", "body": {"model": "Prism-ML/Ternary-Bonsai-27B", "messages": [{"role": "user", "content": "Classify sentiment: Excellent product"}]}}
+{"custom_id": "review-1", "method": "POST", "url": "/v1/chat/completions", "body": {"model": "Prism-ML/Ternary-Bonsai-27B", "messages": [{"role": "user", "content": "Classify sentiment: Terrible experience"}]}}
+{"custom_id": "review-2", "method": "POST", "url": "/v1/chat/completions", "body": {"model": "Prism-ML/Ternary-Bonsai-27B", "messages": [{"role": "user", "content": "Classify sentiment: Average quality"}]}}
