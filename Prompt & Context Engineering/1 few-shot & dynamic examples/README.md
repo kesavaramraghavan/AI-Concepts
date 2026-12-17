@@ -33,3 +33,10 @@ The notebook demonstrates selecting examples using keyword overlap and TF-IDF si
 Dynamic examples are useful for enterprise classification, domain-specific extraction, personalized assistants, large label sets, and adaptive prompting.
 
 **Important:** Retrieve examples only from approved training data. Including evaluation examples in the retrieval pool can cause data leakage.
+
+Production use
+- Enterprise classification systems
+- Domain-specific extraction
+- Personalized assistants
+- Large label taxonomies
+- Adaptive prompting systems
