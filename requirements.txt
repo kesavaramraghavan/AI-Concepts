@@ -8,3 +8,16 @@ tenacity
 openai
 together
 asyncio
+pandas
+scikit-learn
+jinja2
+dspy
+pymupdf
+pdfplumber
+pytesseract
+pillow
+datasketch
+rapidfuzz
+faker
+lark
+sqlalchemy
