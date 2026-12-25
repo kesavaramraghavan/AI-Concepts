@@ -21,3 +21,4 @@ rapidfuzz
 faker
 lark
 sqlalchemy
+tesseract
