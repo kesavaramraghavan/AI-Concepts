@@ -1,6 +1,6 @@
 # OCR & Table Extraction
 
-## 15.1 OCR — Optical Character Recognition
+## OCR — Optical Character Recognition
 
 OCR converts text inside images into machine-readable characters.
 
@@ -24,7 +24,7 @@ The notebook uses a confidence threshold of 70 to identify uncertain words. This
 
 **Remember:** OCR errors involving decimal points, units and negative signs can fundamentally change extracted financial information.
 
-## 15.2 Table Extraction
+## Table Extraction
 
 Table extraction converts visually arranged rows and columns into structured data.
 
@@ -40,6 +40,7 @@ Production table extraction may need to handle merged cells, multi-page tables, 
 
 PyMuPDF provides page-level table discovery through find_tables(). pymupdf.readthedocs.io
 Important production challenges
+
 - Merged cells
 - Multi-page tables
 - Repeated column headers

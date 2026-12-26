@@ -1,6 +1,6 @@
 # Document Ingestion & PDF Parsing
 
-## 14.1 Document Ingestion
+## Document Ingestion
 
 Document ingestion is the process of collecting documents from different sources and bringing them into a standardized processing pipeline.
 
@@ -28,7 +28,7 @@ The manifest gives every document a stable identity. The hash helps detect dupli
 
 ---
 
-## 14.2 PDF Parsing
+## PDF Parsing
 
 PDF parsing extracts text, metadata, images, coordinates, and other structured information from PDF documents.
 
